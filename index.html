@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fensterlicht Pflegedienst</title>
+<meta name="description" content="Ambulanter Pflegedienst in Auenbrück. Tippen Sie an, wobei Sie Hilfe brauchen, und lesen Sie den Zettel am Telefon vor.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Wobei brauchen Sie Hilfe?">
+<meta property="og:description" content="Fensterlicht, ambulanter Pflegedienst in Auenbrück. Eine Musterseite.">
+<meta property="og:image" content="https://winter91p-eng.github.io/pflegedienst-vorschau/bild/vorschau.jpg">
+<meta property="og:url" content="https://winter91p-eng.github.io/pflegedienst-vorschau/">
+<link rel="icon" href="./zeichen.svg" type="image/svg+xml">
+<link rel="license" href="./lizenzen.txt">
+<link rel="preload" href="./schrift/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./stil.css">
+</head>
+<body>
+<a class="sprung" href="#hilfen">Zur Auswahl der Hilfen springen</a>
+
+<header>
+  <a class="marke" href="#tag"><img src="./zeichen.svg" alt="" width="38" height="38"><span><b>Fensterlicht</b><small>Ambulante Pflege <span>in Auenbrück</span></small></span></a>
+  <nav aria-label="Seite"><a href="#zettel">Ihr Zettel</a><a href="#kosten">Kosten</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="ruf" href="tel:+492214710123" aria-label="Anrufen unter 0221 4710 123"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5 9.4 4l1.2 4-2 1.7a13 13 0 0 0 5.7 5.7l1.7-2 4 1.2.5 2.8c.1 1.6-1.2 3-2.8 2.9A16.5 16.5 0 0 1 3.7 6.3C3.6 4.7 5 3.4 6.6 3.5Z"/></svg><span>0221 4710 123</span></a>
+</header>
+
+<main>
+<section id="tag" aria-labelledby="t-tag">
+  <h1 id="t-tag">Wobei brauchen Sie Hilfe?</h1>
+  <div class="szene" data-szene>
+    <picture><source media="(min-width: 960px)" srcset="./bild/haus-0830-breit.webp" data-breit><img src="./bild/haus-0830-schmal.webp" alt="Ein Wohnhaus, vorne offen wie eine Puppenstube. In der Küche sitzt eine ältere Person am Tisch, eine Pflegekraft in Rot steht daneben. Das Auto des Pflegedienstes parkt vor dem Haus." data-schmal fetchpriority="high"></picture>
+    <canvas aria-hidden="true" data-leinwand></canvas>
+  </div>
+  <div class="regler">
+    <p class="uhr"><output for="uhrzeit" data-uhr>08:30 Uhr</output> <span data-satz>Wir geben Medikamente und ziehen Strümpfe an.</span></p>
+    <div class="bahn nur-js">
+      <label for="uhrzeit">Ziehen Sie durch den Tag</label>
+      <input id="uhrzeit" type="range" min="6" max="24" step="0.25" value="8.5" aria-valuetext="8 Uhr 30, Medikamente und Strümpfe" autocomplete="off">
+      <div class="marken" aria-hidden="true" data-marken></div>
+    </div>
+  </div>
+  <form id="hilfen" class="hilfen" autocomplete="off">
+    <p>Wir kommen zu Ihnen nach Hause, in Auenbrück und 15 km Umkreis. <span class="nur-js">Tippen Sie an, was schwerfällt.</span></p>
+    <fieldset>
+      <legend class="stumm">Hilfen über den Tag</legend>
+      <label><input type="checkbox" id="h-0700" value="0700"><time>07:00</time><span><b>Waschen und Anziehen</b><small>Auch duschen und Haare waschen</small></span><i>Körperpflege</i></label>
+      <label><input type="checkbox" id="h-0830" value="0830"><time>08:30</time><span><b>Medikamente und Strümpfe</b><small>Auch Blutzucker messen</small></span><i>auf Verordnung</i></label>
+      <label><input type="checkbox" id="h-1200" value="1200"><time>12:00</time><span><b>Mittagessen</b><small>Kochen, Tisch decken, abwaschen</small></span><i>Haushalt</i></label>
+      <label><input type="checkbox" id="h-1500" value="1500"><time>15:00</time><span><b>Einkauf und Wege</b><small>Einkaufen oder zum Arzt begleiten</small></span><i>Haushalt</i></label>
+      <label><input type="checkbox" id="h-1830" value="1830"><time>18:30</time><span><b>Verband und Spritze</b><small>Wunden versorgen, Insulin geben</small></span><i>auf Verordnung</i></label>
+      <label><input type="checkbox" id="h-2100" value="2100"><time>21:00</time><span><b>Ins Bett gehen</b><small>Umziehen, waschen, hinlegen</small></span><i>Körperpflege</i></label>
+    </fieldset>
+    <a class="taste nur-js" href="#zettel" data-zumzettel>Zettel ansehen</a>
+  </form>
+</section>
+
+<section id="zettel" aria-labelledby="t-zettel">
+  <div class="innen">
+    <div>
+      <h2 id="t-zettel">Ihr Zettel fürs Telefon</h2>
+      <p>Lesen Sie ihn am Telefon einfach vor. Er bleibt in Ihrem Browser, bei uns kommt nichts davon an.</p>
+      <div class="felder nur-js">
+        <label for="fuer">Für wen?<select id="fuer" autocomplete="off"><option value="mich">Für mich selbst</option><option value="mutter" selected>Für meine Mutter</option><option value="vater">Für meinen Vater</option><option value="partnerin">Für meine Partnerin</option><option value="partner">Für meinen Partner</option><option value="andere">Für jemand anderen</option></select></label>
+        <label for="grad">Pflegegrad<select id="grad" autocomplete="off"><option value="?" selected>Weiß ich nicht</option><option value="0">Noch keiner</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      </div>
+      <div class="tasten"><a class="taste rot" href="tel:+492214710123">0221 4710 123 anrufen</a><button class="taste hohl nur-js" type="button" data-kopieren>Text kopieren</button></div>
+      <p class="meldung" role="status" data-meldung></p>
+    </div>
+    <article class="papier" aria-label="Zettel" data-papier tabindex="-1">
+      <p>Guten Tag, ich rufe wegen meiner Mutter an.</p>
+      <p>Wir möchten uns über Hilfe zu Hause beraten lassen.</p>
+      <p>Wann können Sie zu einem ersten Gespräch kommen?</p>
+    </article>
+  </div>
+</section>
+
+<section id="kosten" aria-labelledby="t-kosten">
+  <div class="innen">
+    <h2 id="t-kosten">Wer zahlt was?</h2>
+    <dl>
+      <div><dt>Körperpflege und Haushalt</dt><dd><b>Die Pflegekasse</b> zahlt ab Pflegegrad 2 bis zum Monatsbetrag. Er steht im Balken zu Ihrem Pflegegrad.</dd></div>
+      <div><dt>Auf Verordnung</dt><dd><b>Die Krankenkasse</b> zahlt, wenn Ihre Arztpraxis es verordnet und die Kasse zustimmt. Einen Pflegegrad brauchen Sie dafür nicht. Eine Zuzahlung ist möglich.</dd></div>
+      <div><dt>Was darüber hinausgeht</dt><dd><b>Sie selbst.</b> Den Betrag nennen wir Ihnen schriftlich, bevor Sie etwas unterschreiben.</dd></div>
+    </dl>
+    <figure>
+      <figcaption>So viel zahlt die Pflegekasse höchstens im Monat, wenn ein Pflegedienst kommt</figcaption>
+      <ol data-balken>
+        <li data-grad="2"><span>Pflegegrad 2</span><i></i><b>796 €</b></li>
+        <li data-grad="3"><span>Pflegegrad 3</span><i></i><b>1.497 €</b></li>
+        <li data-grad="4"><span>Pflegegrad 4</span><i></i><b>1.859 €</b></li>
+        <li data-grad="5"><span>Pflegegrad 5</span><i></i><b>2.299 €</b></li>
+      </ol>
+      <p>Ab Pflegegrad 2 kommen bis zu 393 € Entlastungsbetrag im Quartal dazu, zum Beispiel für Hilfe im Haushalt.</p>
+      <p data-gradsatz>Noch kein Pflegegrad? Ein Anruf bei der Pflegekasse genügt für den Antrag. Wir helfen Ihnen dabei.</p>
+      <p class="klein">Stand 1. Januar 2027. Quellen: <a href="https://www.aok.de/pp/rechengroessen/pflegeversicherung/" rel="noopener">AOK</a> und <a href="https://www.barmer.de/unsere-leistungen/pflege/pflegereform-2027" rel="noopener">Barmer</a>.</p>
+    </figure>
+  </div>
+</section>
+
+<section id="kontakt" aria-labelledby="t-kontakt">
+  <div class="innen">
+    <div>
+      <h2 id="t-kontakt">So fangen wir an</h2>
+      <ol class="schritte">
+        <li><b>Sie rufen an</b> und lesen Ihren Zettel vor.</li>
+        <li><b>Wir besuchen Sie</b> zu einem ersten Gespräch. Es kostet nichts.</li>
+        <li><b>Sie entscheiden,</b> wenn Plan und Kosten schriftlich vorliegen.</li>
+      </ol>
+      <a class="nummer" href="tel:+492214710123">0221 4710 123</a>
+      <p>Montag bis Freitag, 8 bis 17 Uhr<br>Lindenweg 4, Auenbrück</p>
+      <p class="klein">Wir kommen zu festen Zeiten und bleiben nicht rund um die Uhr. Im Notfall wählen Sie die 112.</p>
+      <p class="klein">Beispielangaben. Diesen Betrieb gibt es nicht.</p>
+    </div>
+    <img src="./bild/haus-2100-schmal.webp" alt="Dasselbe Haus bei Nacht. Im Schlafzimmer brennt Licht, die Pflegekraft steht am Bett." width="1000" height="700" loading="lazy">
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="innen">
+    <p><b>Musterseite.</b> Betrieb, Ort, Adresse und Telefonnummer sind erfunden. Die Beträge der Pflegekasse sind echt.</p>
+    <details><summary>Impressum</summary><p>Diese Musterseite gehört zu keinem Betrieb. Vor dem echten Einsatz stehen hier Name und Rechtsform, Anschrift, Vertretung, Telefon und E-Mail, Registereintrag und die zuständige Aufsicht.</p></details>
+    <details><summary>Datenschutz</summary><p>Die Seite setzt keine Cookies, speichert nichts und lädt nichts von fremden Servern. Ihre Auswahl verlässt den Browser nicht. Der Anbieter, bei dem die Seite liegt, sieht beim Aufruf technisch bedingt Ihre IP-Adresse.</p></details>
+  </div>
+</footer>
+<script type="module" src="./seite.js"></script>
+</body>
+</html>
