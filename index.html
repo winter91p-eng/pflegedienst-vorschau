@@ -2,17 +2,17 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fensterlicht Pflegedienst</title>
-<meta name="description" content="Ambulanter Pflegedienst in Auenbrück. Tippen Sie an, wobei Sie Hilfe brauchen, und lesen Sie den Zettel am Telefon vor.">
-<meta name="theme-color" content="#ffffff">
+<title>Pflegedienst Lallinger in Untergriesbach</title>
+<meta name="description" content="Ambulante Pflege in Untergriesbach und Umgebung. Sehen Sie, wie ein Tag mit uns aussieht, und wählen Sie Ihr Paket.">
+<meta name="theme-color" content="#14182f">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
-<meta property="og:title" content="Wobei brauchen Sie Hilfe?">
-<meta property="og:description" content="Fensterlicht, ambulanter Pflegedienst in Auenbrück. Eine Musterseite.">
+<meta property="og:title" content="Pflege zu Hause, den ganzen Tag über">
+<meta property="og:description" content="Pflegedienst Lallinger, Untergriesbach und Umgebung.">
 <meta property="og:image" content="https://winter91p-eng.github.io/pflegedienst-vorschau/bild/vorschau.jpg">
 <meta property="og:url" content="https://winter91p-eng.github.io/pflegedienst-vorschau/">
 <link rel="icon" href="./zeichen.svg" type="image/svg+xml">
@@ -24,39 +24,73 @@
 <a class="sprung" href="#hilfen">Zur Auswahl der Hilfen springen</a>
 
 <header>
-  <a class="marke" href="#tag"><img src="./zeichen.svg" alt="" width="38" height="38"><span><b>Fensterlicht</b><small>Ambulante Pflege <span>in Auenbrück</span></small></span></a>
-  <nav aria-label="Seite"><a href="#zettel">Ihr Zettel</a><a href="#kosten">Kosten</a><a href="#kontakt">Kontakt</a></nav>
-  <a class="ruf" href="tel:+492214710123" aria-label="Anrufen unter 0221 4710 123"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5 9.4 4l1.2 4-2 1.7a13 13 0 0 0 5.7 5.7l1.7-2 4 1.2.5 2.8c.1 1.6-1.2 3-2.8 2.9A16.5 16.5 0 0 1 3.7 6.3C3.6 4.7 5 3.4 6.6 3.5Z"/></svg><span>0221 4710 123</span></a>
+  <a class="marke" href="#tag"><img src="./zeichen.svg" alt="" width="38" height="38"><span><b>Lallinger</b><small>Pflegedienst <span>Untergriesbach</span></small></span></a>
+  <nav aria-label="Seite"><a href="#pakete">Pakete</a><a href="#zettel">Ihr Zettel</a><a href="#kosten">Kosten</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="ruf" href="tel:+498999998123" aria-label="Anrufen unter 089 99998 123"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5 9.4 4l1.2 4-2 1.7a13 13 0 0 0 5.7 5.7l1.7-2 4 1.2.5 2.8c.1 1.6-1.2 3-2.8 2.9A16.5 16.5 0 0 1 3.7 6.3C3.6 4.7 5 3.4 6.6 3.5Z"/></svg><span>089 99998 123</span></a>
 </header>
 
 <main>
 <section id="tag" aria-labelledby="t-tag">
   <h1 id="t-tag">Wobei brauchen Sie Hilfe?</h1>
-  <div class="szene" data-szene>
-    <picture><source media="(min-width: 960px)" srcset="./bild/haus-0830-breit.webp" data-breit><img src="./bild/haus-0830-schmal.webp" alt="Ein Wohnhaus, vorne offen wie eine Puppenstube. In der Küche sitzt eine ältere Person am Tisch, eine Pflegekraft in Rot steht daneben. Das Auto des Pflegedienstes parkt vor dem Haus." data-schmal fetchpriority="high"></picture>
-    <canvas aria-hidden="true" data-leinwand></canvas>
+  <div class="film" data-film>
+    <div class="szene da" data-szene="0830"><picture><source media="(min-width: 960px)" srcset="./bild/0830-breit.webp"><img src="./bild/0830-schmal.webp" alt="Eine Pflegerin sitzt mit einem älteren Herrn am Küchentisch und erklärt ihm seine Tabletten." width="864" height="768" fetchpriority="high"></picture></div>
+    <button class="halt nur-js" type="button" data-halt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg><span>Film anhalten</span></button>
+    <p class="symbol">Symbolfilm, nicht unser Team</p>
   </div>
   <div class="regler">
-    <p class="uhr"><output for="uhrzeit" data-uhr>08:30 Uhr</output> <span data-satz>Wir geben Medikamente und ziehen Strümpfe an.</span></p>
+    <p class="uhr"><output for="uhrzeit" aria-live="off" data-uhr>08:30 Uhr</output> <span data-satz>Wir geben Medikamente und ziehen Strümpfe an.</span></p>
     <div class="bahn nur-js">
       <label for="uhrzeit">Ziehen Sie durch den Tag</label>
-      <input id="uhrzeit" type="range" min="6" max="24" step="0.25" value="8.5" aria-valuetext="8 Uhr 30, Medikamente und Strümpfe" autocomplete="off">
+      <input id="uhrzeit" type="range" min="0" max="5" step="1" value="1" aria-valuetext="8 Uhr 30, Medikamente und Strümpfe" autocomplete="off">
       <div class="marken" aria-hidden="true" data-marken></div>
     </div>
   </div>
   <form id="hilfen" class="hilfen" autocomplete="off">
-    <p>Wir kommen zu Ihnen nach Hause, in Auenbrück und 15 km Umkreis. <span class="nur-js">Tippen Sie an, was schwerfällt.</span></p>
+    <p>Wir kommen zu Ihnen nach Hause, in Untergriesbach und Umgebung. <span class="nur-js">Tippen Sie an, was schwerfällt.</span></p>
     <fieldset>
       <legend class="stumm">Hilfen über den Tag</legend>
-      <label><input type="checkbox" id="h-0700" value="0700"><time>07:00</time><span><b>Waschen und Anziehen</b><small>Auch duschen und Haare waschen</small></span><i>Körperpflege</i></label>
+      <label><input type="checkbox" id="h-0700" value="0700"><time>07:00</time><span><b>Waschen und Anziehen</b><small>Auch duschen und kämmen</small></span><i>Körperpflege</i></label>
       <label><input type="checkbox" id="h-0830" value="0830"><time>08:30</time><span><b>Medikamente und Strümpfe</b><small>Auch Blutzucker messen</small></span><i>auf Verordnung</i></label>
-      <label><input type="checkbox" id="h-1200" value="1200"><time>12:00</time><span><b>Mittagessen</b><small>Kochen, Tisch decken, abwaschen</small></span><i>Haushalt</i></label>
+      <label><input type="checkbox" id="h-1200" value="1200"><time>12:00</time><span><b>Mittagessen</b><small>Kochen und beim Essen helfen</small></span><i>Haushalt</i></label>
       <label><input type="checkbox" id="h-1500" value="1500"><time>15:00</time><span><b>Einkauf und Wege</b><small>Einkaufen oder zum Arzt begleiten</small></span><i>Haushalt</i></label>
-      <label><input type="checkbox" id="h-1830" value="1830"><time>18:30</time><span><b>Verband und Spritze</b><small>Wunden versorgen, Insulin geben</small></span><i>auf Verordnung</i></label>
-      <label><input type="checkbox" id="h-2100" value="2100"><time>21:00</time><span><b>Ins Bett gehen</b><small>Umziehen, waschen, hinlegen</small></span><i>Körperpflege</i></label>
+      <label><input type="checkbox" id="h-1830" value="1830"><time>18:30</time><span><b>Verband und Spritze</b><small>Auch den Puls messen</small></span><i>auf Verordnung</i></label>
+      <label><input type="checkbox" id="h-2100" value="2100"><time>21:00</time><span><b>Ins Bett gehen</b><small>Umziehen und zudecken</small></span><i>Körperpflege</i></label>
     </fieldset>
     <a class="taste nur-js" href="#zettel" data-zumzettel>Zettel ansehen</a>
   </form>
+</section>
+
+<section id="pakete" aria-labelledby="t-pakete">
+  <div class="innen">
+    <h2 id="t-pakete">Drei Pakete zur Auswahl</h2>
+    <p class="vor">Jedes Paket passen wir an. Den Preis nennen wir Ihnen schriftlich, bevor Sie etwas unterschreiben.</p>
+    <div class="reihe">
+      <article data-paket="alltag" data-hilfen="1200,1500">
+        <div class="bild"><img src="./bild/paket-alltag.webp" alt="Eine Pflegerin und ein älterer Herr lesen zusammen auf dem Sofa." width="960" height="720" loading="lazy"></div>
+        <h3>Alltag</h3>
+        <p>Wenn der Haushalt zu viel wird.</p>
+        <ul><li>Kochen und Tisch decken</li><li>Einkaufen und Apotheke</li><li>Wäsche und Aufräumen</li><li>Begleitung zum Arzt</li></ul>
+        <p class="wer"><b>Pflegekasse</b> ab Pflegegrad 2, bis zum Monatsbetrag</p>
+        <button class="taste hohl nur-js" type="button" aria-pressed="false">Paket Alltag wählen</button>
+      </article>
+      <article data-paket="morgen" data-hilfen="0700,2100">
+        <div class="bild"><img src="./bild/paket-morgen-abend.webp" alt="Ein Pfleger hilft einem älteren Herrn beim Anziehen." width="960" height="720" loading="lazy"></div>
+        <h3>Morgen und Abend</h3>
+        <p>Wenn Aufstehen und Zubettgehen schwerfallen.</p>
+        <ul><li>Waschen, duschen, rasieren</li><li>An- und Ausziehen</li><li>Aufstehen und Hinlegen</li><li>Hilfe auf der Toilette</li></ul>
+        <p class="wer"><b>Pflegekasse</b> ab Pflegegrad 2, bis zum Monatsbetrag</p>
+        <button class="taste hohl nur-js" type="button" aria-pressed="false">Paket Morgen und Abend wählen</button>
+      </article>
+      <article data-paket="tag" data-hilfen="0700,0830,1200,1500,1830,2100">
+        <div class="bild"><img src="./bild/paket-ganzer-tag.webp" alt="Eine Pflegerin legt einem älteren Herrn im Sessel die Hand auf die Schulter, beide lächeln." width="960" height="720" loading="lazy"></div>
+        <h3>Ganzer Tag</h3>
+        <p>Wenn Sie mehrmals am Tag jemanden brauchen.</p>
+        <ul><li>Die beiden anderen Pakete</li><li>Medikamente und Strümpfe</li><li>Verbände und Spritzen</li><li>Bis zu sechs Besuche am Tag</li></ul>
+        <p class="wer"><b>Pflegekasse</b> wie oben. <b>Krankenkasse</b> für alles, was die Arztpraxis verordnet und die Kasse genehmigt</p>
+        <button class="taste hohl nur-js" type="button" aria-pressed="false">Paket Ganzer Tag wählen</button>
+      </article>
+    </div>
+  </div>
 </section>
 
 <section id="zettel" aria-labelledby="t-zettel">
@@ -68,7 +102,7 @@
         <label for="fuer">Für wen?<select id="fuer" autocomplete="off"><option value="mich">Für mich selbst</option><option value="mutter" selected>Für meine Mutter</option><option value="vater">Für meinen Vater</option><option value="partnerin">Für meine Partnerin</option><option value="partner">Für meinen Partner</option><option value="andere">Für jemand anderen</option></select></label>
         <label for="grad">Pflegegrad<select id="grad" autocomplete="off"><option value="?" selected>Weiß ich nicht</option><option value="0">Noch keiner</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
       </div>
-      <div class="tasten"><a class="taste rot" href="tel:+492214710123">0221 4710 123 anrufen</a><button class="taste hohl nur-js" type="button" data-kopieren>Text kopieren</button></div>
+      <div class="tasten"><a class="taste rot" href="tel:+498999998123">089 99998 123 anrufen</a><button class="taste hohl nur-js" type="button" data-kopieren>Text kopieren</button></div>
       <p class="meldung" role="status" data-meldung></p>
     </div>
     <article class="papier" aria-label="Zettel" data-papier tabindex="-1">
@@ -103,6 +137,7 @@
 </section>
 
 <section id="kontakt" aria-labelledby="t-kontakt">
+  <picture class="ort"><source media="(min-width: 860px)" srcset="./bild/marktplatz-breit.webp"><img src="./bild/marktplatz-schmal.webp" alt="Der Marktplatz von Untergriesbach mit Kirche, bunten Giebelhäusern und Maibaum." width="2200" height="1432" loading="lazy"></picture>
   <div class="innen">
     <div>
       <h2 id="t-kontakt">So fangen wir an</h2>
@@ -111,21 +146,21 @@
         <li><b>Wir besuchen Sie</b> zu einem ersten Gespräch. Es kostet nichts.</li>
         <li><b>Sie entscheiden,</b> wenn Plan und Kosten schriftlich vorliegen.</li>
       </ol>
-      <a class="nummer" href="tel:+492214710123">0221 4710 123</a>
-      <p>Montag bis Freitag, 8 bis 17 Uhr<br>Lindenweg 4, Auenbrück</p>
+      <a class="nummer" href="tel:+498999998123">089 99998 123</a>
+      <p>Montag bis Freitag, 8 bis 17 Uhr</p>
+      <p class="leitung"><b>Lallinger</b><br>Pflegedienstleiter und Geschäftsführer<br>94107 Untergriesbach</p>
       <p class="klein">Wir kommen zu festen Zeiten und bleiben nicht rund um die Uhr. Im Notfall wählen Sie die 112.</p>
-      <p class="klein">Beispielangaben. Diesen Betrieb gibt es nicht.</p>
     </div>
-    <img src="./bild/haus-2100-schmal.webp" alt="Dasselbe Haus bei Nacht. Im Schlafzimmer brennt Licht, die Pflegekraft steht am Bett." width="1000" height="700" loading="lazy">
   </div>
 </section>
 </main>
 
 <footer>
   <div class="innen">
-    <p><b>Musterseite.</b> Betrieb, Ort, Adresse und Telefonnummer sind erfunden. Die Beträge der Pflegekasse sind echt.</p>
-    <details><summary>Impressum</summary><p>Diese Musterseite gehört zu keinem Betrieb. Vor dem echten Einsatz stehen hier Name und Rechtsform, Anschrift, Vertretung, Telefon und E-Mail, Registereintrag und die zuständige Aufsicht.</p></details>
+    <p><b>Vorschau, noch nicht in Betrieb.</b> Telefonnummer und Sprechzeiten sind Platzhalter, die Pakete ein Vorschlag. Die Beträge der Pflegekasse sind echt.</p>
+    <details><summary>Impressum</summary><p>Pflegedienst Lallinger, 94107 Untergriesbach. Geschäftsführer: Lallinger. Vor dem Start fehlen hier noch Vorname, Rechtsform, Straße, Telefon und E-Mail, Registereintrag und die zuständige Aufsicht.</p></details>
     <details><summary>Datenschutz</summary><p>Die Seite setzt keine Cookies, speichert nichts und lädt nichts von fremden Servern. Ihre Auswahl verlässt den Browser nicht. Der Anbieter, bei dem die Seite liegt, sieht beim Aufruf technisch bedingt Ihre IP-Adresse.</p></details>
+    <details><summary>Bilder und Filme</summary><p>Die Menschen in den Filmen sind Darsteller und gehören nicht zum Pflegedienst. Filme: Kampus Production über <a href="https://www.pexels.com/@kampus/" rel="noopener">Pexels</a>, geschnitten und im Licht angepasst. Marktplatz Untergriesbach: <a href="https://commons.wikimedia.org/wiki/File:Untergriesbach_Marktplatz.jpg" rel="noopener">Foto von Aconcagua</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.de" rel="noopener">CC BY-SA 3.0</a>, zugeschnitten.</p></details>
   </div>
 </footer>
 <script type="module" src="./seite.js"></script>
